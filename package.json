@@ -1,0 +1,12 @@
+{
+  "name": "marketing-flight-simulator",
+  "version": "0.2.0",
+  "description": "Marketing Flight Simulator — learn marketing by running one. A benchmark-calibrated marketing ecosystem simulation.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/engine.test.mjs",
+    "start": "python3 -m http.server 8000"
+  },
+  "license": "UNLICENSED",
+  "private": true
+}
